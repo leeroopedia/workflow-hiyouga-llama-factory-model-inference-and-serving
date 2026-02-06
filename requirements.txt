@@ -1,0 +1,25 @@
+# Core dependencies
+torch>=2.1.0
+transformers>=4.41.0
+peft>=0.11.0
+pyyaml>=6.0
+
+# API serving
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+sse-starlette>=1.6.0
+pydantic>=2.0.0
+
+# Web chat interface (optional)
+# gradio>=4.0.0
+
+# vLLM backend (optional - install separately if needed)
+# vllm>=0.4.0
+
+# Quantization support (optional)
+# bitsandbytes>=0.41.0
+# auto-gptq>=0.5.0
+# autoawq>=0.1.0
+
+# Utilities
+accelerate>=0.27.0
